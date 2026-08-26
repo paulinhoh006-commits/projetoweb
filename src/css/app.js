@@ -1,3 +1,3 @@
-import { donationStore  } from "./modules/donationModulo.js";
+import 
 document.querySelecto('#show-window')
 addEventListener ('click', {$windowinner})
