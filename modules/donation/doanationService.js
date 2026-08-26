@@ -13,3 +13,7 @@ const get= (termo="",category="", priority ="todas")=>{
 
 }  
 export{get}
+
+
+
+
